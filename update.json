@@ -1,14 +1,14 @@
 {
-  "version": "1.3.8",
-  "notes": "语音改系统听写；图标去白边；删转发/外链按钮；侧栏收窄三按钮去橙色",
+  "version": "1.3.9",
+  "notes": "群发回车后文字消失；+ 号去文字居中",
   "assets": {
     "arm64": {
-      "url": "https://github.com/liuyifan05-cmd/aiworktop/releases/download/v1.3.8/AI.-1.3.8-arm64.zip",
-      "sha256": "e2e8bec0c1cbff8ede989066dc10da3df9fd75e8cfdfe46c851b730e4cbf6b41"
+      "url": "https://github.com/liuyifan05-cmd/aiworktop/releases/download/v1.3.9/AI.-1.3.9-arm64.zip",
+      "sha256": "23894949071f2815d7f4d5cc4c5f93b699bc2ff7a563b38940f6683763733057"
     },
     "x64": {
-      "url": "https://github.com/liuyifan05-cmd/aiworktop/releases/download/v1.3.8/AI.-1.3.8-x64.zip",
-      "sha256": "8a388ef78b00bf101a5c791caf53970fffac611183784165b6ecdbe35d52192e"
+      "url": "https://github.com/liuyifan05-cmd/aiworktop/releases/download/v1.3.9/AI.-1.3.9-x64.zip",
+      "sha256": "6404f839b2fd6c0c4fdfb89f0e1abf9f2f45bb62effa07e4f0da55eaf97ba235"
     }
   }
 }
