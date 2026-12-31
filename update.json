@@ -1,14 +1,14 @@
 {
-  "version": "1.3.9",
-  "notes": "群发回车后文字消失；+ 号去文字居中",
+  "version": "1.4.0",
+  "notes": "页面缩放三档 80% / 90% / 100%，默认 90%",
   "assets": {
     "arm64": {
-      "url": "https://github.com/liuyifan05-cmd/aiworktop/releases/download/v1.3.9/AI.-1.3.9-arm64.zip",
-      "sha256": "23894949071f2815d7f4d5cc4c5f93b699bc2ff7a563b38940f6683763733057"
+      "url": "https://github.com/liuyifan05-cmd/aiworktop/releases/download/v1.4.0/AI.-1.4.0-arm64.zip",
+      "sha256": "116a6f1237980883c769a33005a52fe1ebdfe59cf6b329bbe5a7c08a87179677"
     },
     "x64": {
-      "url": "https://github.com/liuyifan05-cmd/aiworktop/releases/download/v1.3.9/AI.-1.3.9-x64.zip",
-      "sha256": "6404f839b2fd6c0c4fdfb89f0e1abf9f2f45bb62effa07e4f0da55eaf97ba235"
+      "url": "https://github.com/liuyifan05-cmd/aiworktop/releases/download/v1.4.0/AI.-1.4.0-x64.zip",
+      "sha256": "5c93aaa0a75e84124016ef907a40cf7d60a0585174be0b4d25cb007e2185afd5"
     }
   }
 }
